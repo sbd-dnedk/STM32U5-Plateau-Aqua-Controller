@@ -1,0 +1,10 @@
+Core/Src/hcsr04.c:59:13:delay_us	24	static
+Core/Src/hcsr04.c:69:6:HCSR04_Init	8	static
+Core/Src/hcsr04.c:93:6:HCSR04_ReinitEXTI	4	static
+Core/Src/hcsr04.c:103:6:HCSR04_Trigger	8	static
+Core/Src/hcsr04.c:129:5:HCSR04_IsDataReady	16	static
+Core/Src/hcsr04.c:165:14:HCSR04_GetDistanceRaw	32	static
+Core/Src/hcsr04.c:200:7:HCSR04_GetDistanceCM	56	static
+Core/Src/hcsr04.c:262:7:HCSR04_GetWaterLevelM	32	static
+Core/Src/hcsr04.c:286:7:HCSR04_GetWaterLevelCM	32	static
+Core/Src/hcsr04.c:314:7:HCSR04_MeasureBlocking	48	static
